@@ -1,0 +1,17 @@
+---
+title: "Mia receives a Morton Arboretum Center for Tree Science Graduate Student Research Fellowship!"
+image: "../images/people/mia_gaughan.png"
+date: 2026-12-04
+draft: false
+---
+:::: {.news-item-layout}
+::: {.news-item-text}
+
+Congratulations to Mia on landing a [Morton Arboretum Center for Tree Science](https://mortonarb.org/science/center-for-tree-science/) Graduate Student Research Fellowship! Mia will be working with Drs. Andrew Hipp and Ian Pearse to study intra-individual variation in herbivory on oaks within a reciprocal garden experiment.
+:::
+
+::: {.news-item-image}
+
+[![](../images/people/mia_gaughan.png){.img-fluid .rounded}](https://mortonarb.org/science/center-for-tree-science/)
+:::
+::::
