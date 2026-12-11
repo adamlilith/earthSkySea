@@ -22,6 +22,6 @@ The result is a a dramatic lag between communities and climate. As climate chang
 
 ::: {.news-item-image}
 
-[![](../images/urocitellus_beldingi.jpg){.img-fluid .rounded}](https://doi.org/10.1002/ecog.08010)
+[![](../images/news/urocitellus_beldingi.jpg){.img-fluid .rounded}](https://doi.org/10.1002/ecog.08010)
 :::
 ::::

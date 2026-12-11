@@ -1,0 +1,22 @@
+---
+title: "Island biogeography versus trailing edge dynamics"
+image: "../images/ochotona_princeps_wide.jpg"
+date: 2027-xx-xx
+draft: true
+---
+:::: {.news-item-layout}
+::: {.news-item-text}
+
+The theory of island biogeography posits that extirpations will be more likely on isolated, small habitat patches than on large "mainland" populations, whereas niche theory predict that populations at the "trailing" edge of a species range will retract regardless of island/mainland status.
+
+Using surveys of 570 habitat patches across the warm range edge of the American pika, *Octotona princeps*, we found more evidence for trailing-edge dynamics than for predictions from island biogeography, even though the region otherwise qualifies as a "mainland." Climate change is indeed proceeding to reshape the pattern of biodiversity across the Earth.
+
+**Investigating patterns of density and distributional decline in a habitat specialist not experiencing physical-habitat loss, to inform conservation decisions** [article]<br>
+Beever, E.A., Westover, M.L., **Smith**, A.B., Gerraty, F.D., Billman, P.D., and Smith, F.A. *Oikos*.
+:::
+
+::: {.news-item-image}
+
+[![](../images/ochotona_princeps_wide.jpg){.img-fluid .rounded}](https://doi.org/xxxxxxxxxxxx/)
+:::
+::::
