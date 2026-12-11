@@ -4,8 +4,6 @@ title: Databases, SDMing, Software, and Unsolicited Advice
 
 ## Databases
 
-We maintain and regularly update the following databases. Neither is an attempt at a systematic survey of databases–thus the “opportunistic” aspect.
-
 ::: {.software-entry}
 ::: {.software-entry-image}
 ![](images/databases/odbd.png){.img-fluid .w-100 .rounded}
