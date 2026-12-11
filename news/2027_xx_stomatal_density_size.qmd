@@ -1,0 +1,27 @@
+---
+title: "Effects of climate change plant gas exchange since the 1800s"
+image: "../images/articles/richardson_et_al_2027_stomatal_length.png"
+date: 2027-xx-xx
+draft: true
+---
+:::: {.news-item-layout}
+::: {.news-item-text}
+
+Across the past century, climate change has potentially enabled plants to shift their strategy for "eating air": since they can acquire CO2 more more efficiently, they can adjust their stomatal pores to open less to get the same amount of CO2.
+
+Using herbarium specimens spanning the 1800s the present, we tested the the hypothesis that stomatal pores of two plant species would become less dense and/or decrease in size owing to the ease with which they can now acquire CO2.
+
+Across both species, density did not change, but within *Oenothera macrocarpa*--a plant specialized on dry glade habitats--stomata became significantly smaller. In contrast, *Viola sororia* showed no shifts in stomatal size, even though it flowered earlier in warmer years.
+
+**Phenological and stomatal responses of herbaceous plants to climate change since the 1800s** [open access preprint] [article]<br>
+**Richardson\***, N., **Vilna-Santos\***, L., **Cortes\*\***, A., **Gaughan**, M.K., **Smith**, A.B., and Austin, M.W. *JOURNAL*<br>
+\* Undergraduate author. \*\* High school author.
+:::
+
+::: {.news-item-image}
+
+[![](../images/articles/richardson_et_al_2027_stomatal_length.png){.img-fluid .rounded}](https://doi.org/xxxxxxxxxxxx/)
+
+<small>Changes in stomatal length of *Oenothera macrocarpa* since the 1800s</small>
+:::
+::::

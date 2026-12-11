@@ -1,0 +1,29 @@
+---
+title: "Optimizing wind energy buildout to avoid conflict with birds"
+image: "../images/articles/ashraf_et_al_2027_wind_vs_birds.jpg"
+date: 2027-xx-xx
+draft: true
+---
+:::: {.news-item-layout}
+::: {.news-item-text}
+
+Solving the global climate crisis requires a massive build-out of renewable energy, but these same solutions can have adverse effects on local biodiversity.
+
+In recent work in *Communication in Earth and Environment*, we report on a vulnerability scoping exercise to understand how present-day and potential future wind energy installations across the US intersect with areas of high numbers of rare bird species.
+
+We found that as climate change progresses and causes species to shift their ranges, areas that are relatively "safe" now may become hotspots for impacts on avian communities.
+
+Understanding these trade-offs is foundational to solving the twin climate and biodiversity crises.
+
+**Climate-smart wind energy development for North American bird conservation** [open access]<br>
+Ashraf, U., **Smith, A.B.**, Hernandez, R.R., Bateman, B.L., Gedir, J.V, Grand, J., and Morelli, T.L. *Communications in Earth and Environment*
+
+:::
+
+::: {.news-item-image}
+
+[![](../images/articles/ashraf_et_al_2027_wind_vs_birds.jpg){.img-fluid .rounded}](https://doi.org/xxxxxxxxxxxx/)
+
+<small><a href="https://en.wikipedia.org/wiki/en:Creative_Commons">Creative Commons</a> <a href="https://creativecommons.org/licenses/by/3.0/deed.en">Attribution 3.0 Unported</a></small>
+:::
+::::

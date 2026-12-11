@@ -1,5 +1,7 @@
 ## Current Members
 
+We have joint meetings with the Austin Lab, also at the Missouri Botanical Garden.
+
 ::: {.person-profile}
 ::: {.person-profile-image}
 ![](images/people/adam_b_smith_drop.png){.img-fluid .rounded}

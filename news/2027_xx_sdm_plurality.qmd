@@ -1,0 +1,28 @@
+---
+title: "Is species distribution modeling converging as a field?"
+image: "../images/articles/thonis_et_al_2027_enm_plurality.png"
+date: 2027-xx-xx
+draft: true
+---
+:::: {.news-item-layout}
+::: {.news-item-text}
+
+The practice of species distribution modeling has advanced incredibly over the past quarter-century, with hundreds of studies providing recommendations culminating in an emerging consensus on what makes for a "good" model. But is this consensus occurring in practice?
+
+We enlisted 26 independent teams from across the world to model two species. Given just the species' names and requests for predictions for the present day and two future time periods, teams modeled each species as they would if they were the only team doing so: collating data, designing and implementing the modeling, and model evaluation.
+
+We found that there was far greater variation between teams than with them. Indeed, predictions from the same team looked more alike even when made to future time periods than they did between teams. 
+
+Teams tended to agree in designating areas of very high and very low suitability, but disagreed when trying to delineate areas of intermediate suitability. Differences between teams were driven by decisions early in the workflow like study region size and spatial resolution, predictor selection.
+
+The field of distribution modeling has long pursued generality and accuracy, but consensus remains elusive.
+
+**Is species distribution modeling converging as a field? Consensus and divergence among teams in a blinded experiment** [article]<br>
+Thonis, A., Cavalieri, C.N., Morelli, T.L., Ashraf, U., Lee, A.K.C., Jiménez-Valverde, A., Zarzo-Arias, A., Ascanio, A., Kramer, A.M., Smith, A.M., Naimi, B., Rose, M.B., Ramirez-Reyes, C., Milburn, C., Zurell, D., Warren, D., Nemer, D., Wilkinson, D.P., Arlé, E., Lim, F.K.S., Owens, H.L., Ondo, I., Dahan, I., Kass, J.M., Franklin, J., Bracken, J., Svenning, J-C., Belmaker, J., Serra-Díaz, J.M., White, J.D.M., Zhu, K., Farleigh, K., Ash, L.V., Aguirre-Lopez, L.J., Pertierra, L.R., Ledger, M.J., Fitzpatrick, M.C., Nobis, M.P., Zimmermann, N.E., Hepner Ucko, O., Peña-Aguilera, P.O., Title, P., Aragón, P., Jinga, P., Brun, P., Valavi, R.M., Chefaoui, R.M., Mateo, R.G., Pienaar, R., Pironon, S., Velazco, S.J.E., Volkel, S., Leão, T., Jezkova, T., Bonebrake, T.C., Feng, X., Chen, X., Song, Y., **Smith, A.B.**
+:::
+
+::: {.news-item-image}
+
+[![](../images/articles/thonis_et_al_2027_enm_plurality.png){.img-fluid .rounded}](https://doi.org/xxxxxxxxxxxx/)
+:::
+::::

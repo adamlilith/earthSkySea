@@ -17,7 +17,7 @@ We maintain and regularly update the following databases. Neither is an attempt 
 An attempt to catalogue the diversity of biodiversity databases, currently with ~400 entries. Looking for specimen databases? Animal tracking data? Traits? Biotic interactions? Range maps? Phylogenies? Images and video? It’s all here!
 :::
 :::
-
+<!--
 ::: {.software-entry}
 ::: {.software-entry-image}
 ![](images/databases/odwg.png){.img-fluid .w-100 .rounded}
@@ -29,7 +29,7 @@ An attempt to catalogue the diversity of biodiversity databases, currently with 
 A running list of stochastic weather generators. New but growing!
 :::
 :::
-
+-->
 ## SDMing
 
 Four-or-so tools I recommend for how to learn to do species distribution modeling:
