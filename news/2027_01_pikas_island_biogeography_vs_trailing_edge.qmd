@@ -1,7 +1,7 @@
 ---
 title: "Island biogeography versus trailing edge dynamics"
 image: "../images/ochotona_princeps_wide.jpg"
-date: 2027-xx-xx
+date: 2027-01-15
 draft: true
 ---
 :::: {.news-item-layout}
@@ -11,8 +11,8 @@ The theory of island biogeography posits that extirpations will be more likely o
 
 Using surveys of 570 habitat patches across the warm range edge of the American pika, *Octotona princeps*, we found more evidence for trailing-edge dynamics than for predictions from island biogeography, even though the region otherwise qualifies as a "mainland." Climate change is indeed proceeding to reshape the pattern of biodiversity across the Earth.
 
-**Investigating patterns of density and distributional decline in a habitat specialist not experiencing physical-habitat loss, to inform conservation decisions** [article]<br>
-Beever, E.A., Westover, M.L., **Smith**, A.B., Gerraty, F.D., Billman, P.D., and Smith, F.A. *Oikos*.
+**Relative contributions of climatic and biogeographic processes in governing density and multi-scale distributional patterns across a trailing-edge mainland**  \[[open access](<https://doi.org/10.1002/oik.12371>)\]  
+Westover, M.L., Beever, E.A., **Smith**, A.B., Gerraty, F.D., Billman, P.D., and Smith, F.A. In press. _Oikos_. In press.
 :::
 
 ::: {.news-item-image}
